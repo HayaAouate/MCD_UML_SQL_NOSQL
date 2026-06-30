@@ -1,0 +1,37 @@
+@startuml mcd-amorce
+
+' MCD partiel — EC03 — SkillHub
+' Cardinalités en notation Merise (0,1) (1,1) (0,N) (1,N)
+
+skinparam linetype ortho
+skinparam shadowing false
+skinparam padding 4
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 12
+
+skinparam entity {
+  BackgroundColor #FFF8DC
+  BorderColor #555555
+  FontStyle bold
+}
+
+hide circle
+hide empty members
+
+entity UTILISATEUR {
+  * id : INT
+  ..
+  email : VARCHAR(255)
+  nom : VARCHAR(100)
+}
+
+entity ATELIER {
+  * id : INT
+  ..
+  titre : VARCHAR(150)
+  date_debut : DATE
+}
+
+UTILISATEUR "1,1" -- "0,N" ATELIER : anime >
+
+@enduml

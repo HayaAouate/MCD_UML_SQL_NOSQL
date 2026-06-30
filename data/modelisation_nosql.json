@@ -1,0 +1,10 @@
+{
+  "_id": "64a2b3c4e5d6f7g8h9i0j1k2",
+  "user_id": 42,
+  "action": "LOGIN",
+  "timestamp": "2026-06-30T09:00:00Z",
+  "metadata": {
+    "ip_address": "192.168.1.15",
+    "user_agent": "Mozilla/5.0 0"
+  }
+}
